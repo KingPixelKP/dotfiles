@@ -1,0 +1,110 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "show_edit_predictions": false,
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "languages": {
+    "C++": {
+      "show_edit_predictions": false
+    }
+  },
+  "ssh_connections": [
+    {
+      "host": "bulbasaur-1",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/cp02"
+          ]
+        },
+        {
+          "paths": [
+            "/home/cp02/cp2"
+          ]
+        }
+      ]
+    }
+  ],
+  "git_panel": {
+    "group_by": "staging",
+    "tree_view": true,
+    "dock": "left"
+  },
+  "project_panel": {
+    "dock": "right"
+  },
+  "edit_predictions": {
+    "button": false,
+    "provider": "copilot"
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000
+    }
+  },
+  "diff_view_style": "split",
+  "agent": {
+    "threads_sidebar": {
+      "position": "left",
+      "auto_open": false
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "cli_default_open_behavior": "existing_window",
+  "icon_theme": {
+    "mode": "light",
+    "light": "Catppuccin Mocha",
+    "dark": "Catppuccin Mocha"
+  },
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Tokyo Night",
+  },
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": [
+          "--background-index",
+          "--clang-tidy",
+          "--header-insertion=never",
+          "--completion-style=detailed",
+          "--compile-commands-dir=${workspaceFolder}",
+        ],
+      },
+    },
+  },
+
+  "buffer_font_family": "Noto Sans Mono",
+  "buffer_font_fallbacks": [
+    "FantasqueSansM Nerd Font Mono",
+    "DejaVu Sans Mono",
+  ],
+
+  "terminal": {
+    "font_family": "Noto Sans Mono",
+    "font_fallbacks": ["FantasqueSansM Nerd Font Mono", "DejaVu Sans Mono"],
+  },
+}
