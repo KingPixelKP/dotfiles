@@ -304,6 +304,12 @@ for i = 1, 10 do
 	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
+-- Move focused workspace to a monitor with mainMod + ALT + [1-2]
+local monitorsByNumber = { "eDP-1", "desc:AOC CU34G4" }
+for i, monitor in ipairs(monitorsByNumber) do
+	hl.bind(mainMod .. " + ALT + " .. i, hl.dsp.workspace.move({ monitor = monitor }))
+end
+
 -- Example special workspace (scratchpad)
 hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
